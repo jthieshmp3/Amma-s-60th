@@ -1652,6 +1652,31 @@ body {
   display: none !important;
 }
 
+/* Mobile-friendly tweaks */
+@media (max-width: 640px) {
+  .voice-privacy-note {
+    font-size: 0.82rem;
+    padding: 0 0.5rem;
+  }
+  .voice-module-card {
+    padding: 1rem;
+  }
+  .voice-action-wrapper {
+    width: 6.5rem;
+    height: 6.5rem;
+  }
+  .voice-circle-btn {
+    width: 4.5rem;
+    height: 4.5rem;
+  }
+  .caption-italic-small {
+    font-size: 0.75rem;
+  }
+  .scrapbook-grid {
+    gap: 0.75rem;
+  }
+}
+
 /* ================= CELEBRATORY BALLOON REVEAL OVERLAY ================= */
 .balloon-overlay {
   position: fixed;
