@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>RSVP & Wishes | Maheswari's 60th Birthday</title>
+  <meta name="description" content="Please RSVP and leave a sweet wish or voice note for Maheswari's 60th Birthday.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-brand-cream text-brand-dark min-h-screen selection:bg-brand-rose/20 selection:text-brand-dark">
+
+  <!-- Global Floating Navigation Bar -->
+  <header class="header-nav" style="opacity: 1; visibility: visible;">
+    <nav class="nav-links">
+      <a href="index.html" class="nav-btn">Intro</a>
+      <a href="index.html?scene=2" class="nav-btn">Memories</a>
+      <a href="rsvp.html" class="nav-btn active">RSVP</a>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="main-container" style="opacity: 1; visibility: visible;">
+
+    <!-- ================= SCENE 3: RSVP ================= -->
+    <section id="rsvp-scene" class="scene active-scene" style="opacity: 1; display: flex;">
+      <div class="rsvp-container">
+        
+        <!-- Back link -->
+        <div class="back-link-wrapper rsvp-animate" style="opacity: 1; transform: translate(0, 0);">
+          <a href="index.html?scene=2" class="btn-text-nav" style="text-decoration: none;">
+            <i data-lucide="chevron-left" class="nav-icon"></i>
+            Back to Memories
+          </a>
+        </div>
+
+        <!-- Main interactive form box -->
+        <div class="form-outer-wrapper">
+          
+          <!-- Success State Card -->
+          <div id="rsvp-success-card" class="success-card hidden">
+            <div class="success-icon-circle animate-bounce">
+              <i data-lucide="check" class="w-8 h-8"></i>
+            </div>
+            <h3 class="card-title">Response Saved!</h3>
+            <p id="rsvp-success-message" class="card-text">
+              Thank you! Your response has been successfully recorded.
+            </p>
+            <button id="btn-rsvp-another" class="btn-secondary">
+              Submit another response
+            </button>
+          </div>
+
+          <!-- Main Input Form Card -->
+          <div id="rsvp-form-card" class="form-card rsvp-animate" style="opacity: 1; transform: translate(0, 0);">
+            
+            <div class="form-header">
+              <h2 class="card-title">RSVP & Send Your Love</h2>
+              <p class="card-subtitle">
+                Tell us if you can make it to her birthday celebration, or record a special voice note if you cannot attend.
+              </p>
+            </div>
+
+            <!-- Attendance Select Toggles -->
+            <div class="toggle-container">
+              <button type="button" id="toggle-attending" class="toggle-btn">
+                <div class="toggle-icon-circle">
+                  <i data-lucide="party-popper" class="toggle-icon"></i>
+                </div>
+                <div class="toggle-btn-text">
+                  <span class="toggle-title">I can come</span>
+                  <span class="toggle-subtitle">Count me in for the celebration</span>
+                </div>
+              </button>
+
+              <button type="button" id="toggle-absent" class="toggle-btn">
+                <div class="toggle-icon-circle">
+                  <i data-lucide="heart" class="toggle-icon"></i>
+                </div>
+                <div class="toggle-btn-text">
+                  <span class="toggle-title">I can't come</span>
+                  <span class="toggle-subtitle">...but I'd love to send a wish</span>
+                </div>
+              </button>
+            </div>
+
+            <!-- Submit Form -->
+            <form id="invite-form" class="rsvp-form hidden">
+              
+              <!-- Form Fields Wrapper -->
+              <div id="form-fields-wrapper" class="fields-grid">
+                
+                <!-- Your Name (Common) -->
+                <div class="input-group">
+                  <label for="input-name" class="input-label">
+                    Your Name <span class="required-star">*</span>
+                  </label>
+                  <input
+                    type="text"
+                    id="input-name"
+                    name="name"
+                    required
+                    placeholder="Enter your full name"
+                    class="form-input"
+                  />
+                </div>
+
+                <!-- Guest Select (RSVP only) -->
+                <div id="group-guests" class="input-group">
+                  <label for="select-guests" class="input-label">
+                    Number of Guests (including yourself)
+                  </label>
+                  <select
+                    id="select-guests"
+                    name="guests"
+                    class="form-select"
+                  >
+                    <option value="1">1 Person</option>
+                    <option value="2">2 People</option>
+                    <option value="3">3 People</option>
+                    <option value="4">4 People</option>
+                    <option value="5">5+ People</option>
+                  </select>
+                </div>
+
+                <!-- Car Number Plate (RSVP only, for guard house registration) -->
+                <div id="group-plate" class="input-group">
+                  <label for="input-plate" class="input-label">
+                    Car Number Plate (for guard house registration)
+                  </label>
+                  <input
+                    type="text"
+                    id="input-plate"
+                    name="carPlate"
+                    placeholder="e.g. WGE 1234"
+                    class="form-input"
+                  />
+                </div>
+
+                <!-- Voice Recorder Module (Voice Wishes only) -->
+                <div id="group-recorder" class="input-group hidden">
+                  <label class="input-label">
+                    Your Voice Wish <span class="required-star">*</span>
+                  </label>
+                  
+                  <!-- Voice Wishes Box -->
+                  <div class="voice-module-card">
+                    <div class="voice-header">
+                      <span class="voice-tag">Voice Wishes Module</span>
+                      <h4 id="voice-status-title" class="voice-status-title">Record a Heartfelt Voice Note</h4>
+                    </div>
+
+                    <!-- Voice Button interactive zone -->
+                    <div class="voice-action-wrapper">
+                      <!-- Pulsing rings -->
+                      <div id="voice-pulse-ring-1" class="pulse-ring bg-ping hidden"></div>
+                      <div id="voice-pulse-ring-2" class="pulse-ring bg-pulse hidden"></div>
+
+                      <!-- Control buttons -->
+                      <button type="button" id="btn-record-mic" class="voice-circle-btn record-idle" title="Start Recording">
+                        <i data-lucide="mic" class="w-10 h-10"></i>
+                      </button>
+                      <button type="button" id="btn-record-stop" class="voice-circle-btn record-active hidden" title="Stop Recording">
+                        <i data-lucide="square" class="w-8 h-8"></i>
+                      </button>
+                      <button type="button" id="btn-record-play" class="voice-circle-btn record-play-idle hidden" title="Play Recording">
+                        <i data-lucide="play" class="w-10 h-10 ml-1"></i>
+                      </button>
+                      <button type="button" id="btn-record-pause" class="voice-circle-btn record-play-active hidden animate-pulse" title="Pause Playback">
+                        <i data-lucide="pause" class="w-8 h-8"></i>
+                      </button>
+                    </div>
+
+                    <!-- Timer -->
+                    <div class="voice-timer-block">
+                      <span id="voice-timer-display" class="timer-digits">0:00</span>
+                      <span id="voice-timer-label" class="timer-label">Ready to record</span>
+                    </div>
+
+                    <!-- Offline/Insecure protocol Fallback Warn Block -->
+                    <div id="voice-fallback-warn" class="fallback-warn-card hidden">
+                      <p class="warn-text">
+                        <strong>Note:</strong> Microphones require a secure server (like <code>https://</code> or <code>localhost</code>) to record. You can still write your sweet wish in the message box below!
+                      </p>
+                    </div>
+
+                    <p class="voice-privacy-note">🤫 Don't worry, your voice will only be heard by Amma.</p>
+
+                    <!-- Voice control bar -->
+                    <div id="voice-control-bar" class="voice-control-bar hidden">
+                      <button type="button" id="btn-record-reset" class="control-reset-btn">
+                        <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                        Delete & Redo
+                      </button>
+                      <div class="control-success-badge">
+                        <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
+                        Voice Note Loaded
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Written Message (Common) -->
+                <div class="input-group">
+                  <label for="input-message" id="label-message" class="input-label">
+                    Optional message to Mum
+                  </label>
+                  <textarea
+                    id="input-message"
+                    name="message"
+                    rows="3"
+                    placeholder="Leave a sweet word..."
+                    class="form-textarea"
+                  ></textarea>
+                </div>
+
+              </div>
+
+              <!-- Submit Button -->
+              <button type="submit" id="btn-rsvp-submit" class="btn-submit-primary">
+                <i data-lucide="send" class="btn-icon"></i>
+                <span id="submit-btn-text">Submit RSVP</span>
+              </button>
+
+            </form>
+          </div>
+
+        </div>
+
+        <!-- RSVP Utilities footer contacts -->
+        <div class="rsvp-footer rsvp-animate" style="opacity: 1; transform: translate(0, 0);">
+          <span class="footer-help-text">Need Help? Contact Organizer</span>
+          
+          <div class="utility-pills-list">
+            <!-- Google Maps Link -->
+            <a href="https://www.google.com/maps/search/?api=1&query=33,+Jalan+Nusaputra+1/2A+,+Bandar+Nusaputra,+Puchong" target="_blank" rel="noopener noreferrer" class="utility-pill" title="Open party location in Google Maps">
+              <i data-lucide="map" class="pill-icon text-brand-rose"></i>
+              <span>Google Maps</span>
+            </a>
+
+            <!-- Waze Link -->
+            <a href="https://waze.com/ul?q=33,%20Jalan%20Nusaputra%201/2A%20,%20Bandar%20Nusaputra,%20Puchong" target="_blank" rel="noopener noreferrer" class="utility-pill" title="Open party location in Waze">
+              <i data-lucide="navigation" class="pill-icon text-brand-rose"></i>
+              <span>Waze Map</span>
+            </a>
+
+            <!-- WhatsApp Link -->
+            <a href="https://wa.me/601121836240" target="_blank" rel="noopener noreferrer" class="utility-pill" title="Contact Organizer on WhatsApp">
+              <i data-lucide="message-square" class="pill-icon text-brand-rose"></i>
+              <span>WhatsApp Contact</span>
+            </a>
+
+            <!-- Calendar Link -->
+            <a href="#" id="btn-add-calendar" class="utility-pill" title="Add celebration date to Calendar">
+              <i data-lucide="calendar-plus" class="pill-icon text-brand-rose"></i>
+              <span>Add to Calendar</span>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Minimal Footer -->
+  <footer class="global-footer" style="opacity: 1; visibility: visible;">
+    <span>Amma's 60th Birthday Celebration</span>
+  </footer>
+
+  <!-- Scripts -->
+  <!-- GSAP Core & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Main Logic -->
+  <script src="script.js"></script>
+</body>
+</html>

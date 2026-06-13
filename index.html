@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Maheswari's 60th Birthday Celebration | Special Invitation</title>
+  <meta name="description" content="You are warmly invited to a special 60th birthday Hi-Tea celebration for Maheswari. Join us to celebrate, review memories, and share your wishes.">
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="bg-brand-cream text-brand-dark min-h-screen selection:bg-brand-rose/20 selection:text-brand-dark">
+
+  <!-- ================= CELEBRATORY BALLOON REVEAL OVERLAY ================= -->
+  <div id="balloon-overlay" class="balloon-overlay">
+    <div id="balloon-container"></div>
+    <div class="reveal-message">
+      <h1 class="reveal-title">Maheswari</h1>
+      <p class="reveal-subtitle">Happy 60th Birthday</p>
+    </div>
+  </div>
+
+  <!-- Global Floating Navigation Bar -->
+  <header class="header-nav">
+    <nav class="nav-links">
+      <button data-scene="1" class="nav-btn active">Intro</button>
+      <button data-scene="2" class="nav-btn">Memories</button>
+      <a href="rsvp.html" class="nav-btn" style="text-decoration: none;">RSVP</a>
+    </nav>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="main-container">
+
+    <!-- ================= SCENE 1: INTRO ================= -->
+    <section id="intro-scene" class="scene active-scene">
+      <div class="intro-container">
+        
+        <!-- Header Sparkles bar -->
+        <div class="scene-header-bar">
+          <span class="badge-text">Birthday Invitation</span>
+          <div id="sparkles-container" class="sparkles-group">
+            <i data-lucide="sparkles" class="sparkle-icon animate-pulse"></i>
+            <span class="sparkle-text">Milestone celebration</span>
+          </div>
+        </div>
+
+        <!-- Split Grid Content -->
+        <div class="split-grid">
+          
+          <!-- Left Content -->
+          <div class="intro-content">
+            <h1 class="headline animate-y">
+              Celebrating <br>
+              <span class="highlight-text">Amma's 60th<span class="highlight-line"></span></span>
+            </h1>
+            
+            <p class="subheadline animate-y">
+              You are warmly invited to a special Hi-Tea birthday celebration. Join us to look back at beautiful memories, share stories, and celebrate this special milestone together.
+            </p>
+
+            <!-- Premium Event Details Card -->
+            <div class="event-details-card animate-y">
+              <div class="card-glow-border"></div>
+              <div class="event-details-grid">
+                
+                <!-- Date Item -->
+                <div class="event-card-item">
+                  <div class="event-card-icon-wrap">
+                    <i data-lucide="calendar" class="event-card-icon"></i>
+                  </div>
+                  <div class="event-card-info">
+                    <span class="event-card-label">When</span>
+                    <span class="event-card-value">Wednesday, 17th June 2026</span>
+                  </div>
+                </div>
+
+                <!-- Time Item -->
+                <div class="event-card-item">
+                  <div class="event-card-icon-wrap">
+                    <i data-lucide="clock" class="event-card-icon"></i>
+                  </div>
+                  <div class="event-card-info">
+                    <span class="event-card-label">Time</span>
+                    <span class="event-card-value">6:00 PM</span>
+                  </div>
+                </div>
+
+                <!-- Venue Item -->
+                <div class="event-card-item">
+                  <div class="event-card-icon-wrap">
+                    <i data-lucide="map-pin" class="event-card-icon"></i>
+                  </div>
+                  <div class="event-card-info">
+                    <span class="event-card-label">Where</span>
+                    <span class="event-card-value">33, Jalan Nusaputra 1/2A, Puchong</span>
+                  </div>
+                </div>
+
+              </div>
+            </div>
+
+            <div class="cta-wrapper animate-y">
+              <button id="btn-enter-surprise" class="btn-primary">
+                Entry memory lane
+                <i data-lucide="arrow-right" class="btn-icon"></i>
+                <span class="btn-glow"></span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Right Polaroid Frame -->
+          <div class="intro-frame-wrapper">
+            <div id="hero-card-container" class="perspective-container">
+              <div id="hero-card" class="polaroid-card">
+                <!-- Shimmer reflection overlay -->
+                <div class="card-shimmer"></div>
+
+                <!-- Photo box -->
+                <div class="photo-box">
+                  <!-- Dotted pattern overlay -->
+                  <div class="dotted-grid"></div>
+                  
+                  <!-- Corner Brackets -->
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+
+                  <img src="hero-potrait.png" alt="Amma's Portrait" class="real-photo">
+                </div>
+
+                <!-- Card Label Bottom -->
+                <div class="card-caption">
+                  <p class="caption-italic">Celebrating Her</p>
+                  <p class="caption-meta">Est. 1966 · With Love</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Elegant Running Ticker Banner -->
+        <div class="ticker-wrap animate-y">
+          <div class="ticker-track">
+            <span class="ticker-item">Amma's 60th Birthday Celebration</span>
+            <span class="ticker-dot"></span>
+            <span class="ticker-item">Wednesday, 17th June 2026</span>
+            <span class="ticker-dot"></span>
+            <span class="ticker-item">6:00 PM</span>
+            <span class="ticker-dot"></span>
+            <span class="ticker-item">33, Jalan Nusaputra 1/2A, Puchong</span>
+            <span class="ticker-dot"></span>
+            <!-- Duplicate content to ensure a seamless infinite loop visual -->
+            <span class="ticker-item">Amma's 60th Birthday Celebration</span>
+            <span class="ticker-dot"></span>
+            <span class="ticker-item">Wednesday, 17th June 2026</span>
+            <span class="ticker-dot"></span>
+            <span class="ticker-item">6:00 PM</span>
+            <span class="ticker-dot"></span>
+            <span class="ticker-item">33, Jalan Nusaputra 1/2A, Puchong</span>
+            <span class="ticker-dot"></span>
+          </div>
+        </div>
+
+        <!-- Location Footer Bar -->
+        <div class="scene-footer-bar animate-y">
+          <p class="footer-credit">Amma's 60th Birthday Celebration</p>
+          <div class="footer-meta">
+            <span>33, Jalan Nusaputra 1/2A, Puchong</span>
+          </div>
+        </div>v>
+
+      </div>
+    </section>
+    <!-- ================= SCENE 2: MEMORIES ================= -->
+    <section id="timeline-scene" class="scene">
+      <div class="timeline-container">
+        
+        <!-- Back Link -->
+        <div class="back-link-wrapper timeline-header-animate">
+          <button id="btn-back-intro" class="btn-text-nav">
+            <i data-lucide="arrow-left" class="nav-icon"></i>
+            Back to Intro
+          </button>
+        </div>
+
+        <!-- Scene Header -->
+        <div class="scene-title-block">
+          <h2 class="scene-title timeline-header-animate">Recreating Beautiful Memories</h2>
+          <div class="title-divider timeline-header-animate"></div>
+          <p class="scene-desc timeline-header-animate">
+            Before you consider joining us, look through these beautiful memories from three years ago when we celebrated Mom's birthday with all the siblings. If it warms your heart, click on the next page to join us!
+          </p>
+        </div>
+
+        <!-- Scrapbook Grid Gallery -->
+        <div id="scroll-timeline-wrapper" class="scrapbook-gallery-wrapper">
+          <div class="scrapbook-grid">
+            
+            <!-- Polaroid 1 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="0">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-1.jpg" alt="Memory Phase 1" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">dont</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 2 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="1">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-2.jpg" alt="Memory Phase 2" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">you</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 3 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="2">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-3.jpg" alt="Memory Phase 3" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">want</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 4 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="3">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-4.jpg" alt="Memory Phase 4" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">to</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 5 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="4">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-5.jpg" alt="Memory Phase 5" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">create</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 6 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="5">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-6.jpg" alt="Memory Phase 6" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">this</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 7 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="6">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-7.jpg" alt="Memory Phase 7" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">memories</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 8 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="7">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-8.jpg" alt="Memory Phase 8" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">again</p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Polaroid 9 -->
+            <div class="scrapbook-card-wrapper scrapbook-item" data-idx="8">
+              <div class="scrapbook-polaroid" data-tilt="true">
+                <div class="card-shimmer"></div>
+                <div class="photo-box">
+                  <div class="dotted-grid"></div>
+                  <div class="corner-bracket top-left"></div>
+                  <div class="corner-bracket top-right"></div>
+                  <div class="corner-bracket bottom-left"></div>
+                  <div class="corner-bracket bottom-right"></div>
+                  <img src="phase-9.png" alt="Memory Phase 9" class="real-photo">
+                </div>
+                <div class="card-caption-small">
+                  <p class="caption-italic-small">?</p>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <!-- Heartwarming prompt CTA before RSVP -->
+        <div class="memories-cta-message timeline-header-animate">
+          <p>If these memories warm your heart, join us to create even more beautiful moments together.</p>
+        </div>
+
+        <!-- Footer Navigation links -->
+        <div class="timeline-footer border-t-line">
+          <button id="btn-back-intro-foot" class="btn-text-nav">
+            <i data-lucide="arrow-left" class="nav-icon"></i>
+            Back to Intro
+          </button>
+
+          <a href="rsvp.html" class="btn-primary" style="text-decoration: none;">
+            Click here to Join Us
+            <i data-lucide="arrow-right" class="btn-icon"></i>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Global Minimal Footer -->
+  <footer class="global-footer">
+    <span>Amma's 60th Birthday Celebration</span>
+  </footer>er>
+
+  <!-- Scripts -->
+  <!-- GSAP Core & ScrollTrigger CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Main Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
